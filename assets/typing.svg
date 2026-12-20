@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="56" viewBox="0 0 1200 56"><rect width="1200" height="56" rx="10" fill="#0e1a2b"/><text x="600" y="36" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="21" fill="#e8e2d4">6 of 6 faults caught · 540 of 540 false claims caught · Attack success 0.147 · Judge flip rate 0.917</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="54" viewBox="0 0 1200 54" role="img" aria-label="Measured results">
+<rect width="1200" height="54" rx="16" fill="#0b1230"/>
+<g font-family="Inter,Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">
+<text x="600" y="35" fill="#a5f3fc" opacity="0">ARGUS caught 6 of 6 planted faults · self verify 0 of 6<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.05;.18;.23;1" dur="15s" repeatCount="indefinite"/></text>
+<text x="600" y="35" fill="#6ee7b7" opacity="0">MICRO-SHERLOCK caught 540 of 540 false claims · F1 0.919<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.2;.25;.38;.43;1" dur="15s" repeatCount="indefinite"/></text>
+<text x="600" y="35" fill="#fcd34d" opacity="0">Prompt injection attack success cut to 0.147 · accuracy 0.906<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.4;.45;.58;.63;1" dur="15s" repeatCount="indefinite"/></text>
+<text x="600" y="35" fill="#f9a8d4" opacity="0">LLM judge position flip rate 0.917 · measured, not assumed<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.6;.65;.78;.83;1" dur="15s" repeatCount="indefinite"/></text>
+<text x="600" y="35" fill="#c4b5fd" opacity="0">Every number comes from a run you can open and verify<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.8;.85;.97;1" dur="15s" repeatCount="indefinite"/></text>
+</g></svg>
