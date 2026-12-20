@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Malahil Ghauri, BS Artificial Intelligence student and AI researcher" width="100%"/>
+<img src="https://raw.githubusercontent.com/malahilghauri-design/malahilghauri-design/main/assets/banner.svg?v=3" alt="Malahil Ghauri, BS Artificial Intelligence student and AI researcher" width="100%"/>
 
-<img src="assets/typing.svg" alt="Measured results from my repositories" width="100%"/>
+<img src="https://raw.githubusercontent.com/malahilghauri-design/malahilghauri-design/main/assets/typing.svg?v=3" alt="Measured results from my repositories" width="100%"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/malahil-ghauri-4b5812357/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Animated-8b5cf6?style=for-the-badge&logo=githubpages&logoColor=white)](https://github.com/malahilghauri-design/malahilghauri-design/blob/main/portfolio/index.html)
-[![Email](https://img.shields.io/badge/Email-malahilghauri%40gmail.com-e0509e?style=for-the-badge&logo=gmail&logoColor=white)](mailto:malahilghauri@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Animated-147d74?style=for-the-badge&logo=githubpages&logoColor=white)](https://github.com/malahilghauri-design/malahilghauri-design/blob/main/portfolio/index.html)
+[![Email](https://img.shields.io/badge/Email-malahilghauri%40gmail.com-b08d57?style=for-the-badge&logo=gmail&logoColor=white)](mailto:malahilghauri@gmail.com)
 [![Open to research](https://img.shields.io/badge/Open%20to-Funded%20Research-2fd39a?style=for-the-badge)](#open-to)
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/malahilghauri-design/malahilghauri-design/main/assets/divider.svg?v=3" width="100%" alt=""/>
 
 ## About me
 
@@ -32,29 +32,29 @@ I am open to **funded research internships, fellowships and collaborations** in 
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![LLM Evaluation](https://img.shields.io/badge/LLM%20Evaluation-25c7d9?style=flat-square)
-![Prompt Injection Defence](https://img.shields.io/badge/Prompt%20Injection%20Defence-e0509e?style=flat-square)
+![Prompt Injection Defence](https://img.shields.io/badge/Prompt%20Injection%20Defence-b08d57?style=flat-square)
 ![Agent Safety](https://img.shields.io/badge/Agent%20Safety-2fd39a?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG%20and%20Retrieval-8b5cf6?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG%20and%20Retrieval-147d74?style=flat-square)
 ![Statistics](https://img.shields.io/badge/Bootstrap%20and%20Paired%20Tests-ffb454?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/malahilghauri-design/malahilghauri-design/main/assets/divider.svg?v=3" width="100%" alt=""/>
 
 ## Measured results
 
 | Project | Question | Measured result |
 |---|---|---|
-| [![Dark Factory](https://img.shields.io/badge/Dark%20Factory-8b5cf6?style=flat-square)](https://github.com/malahilghauri-design/Dark-factory) | Can a coding factory catch its own false success claims? | **ARGUS caught 6 of 6 planted faults. Self verify caught 0 of 6.** Local simulation, labelled as such |
+| [![Dark Factory](https://img.shields.io/badge/Dark%20Factory-147d74?style=flat-square)](https://github.com/malahilghauri-design/Dark-factory) | Can a coding factory catch its own false success claims? | **ARGUS caught 6 of 6 planted faults. Self verify caught 0 of 6.** Local simulation, labelled as such |
 | [![MICRO-SHERLOCK](https://img.shields.io/badge/MICRO--SHERLOCK-25c7d9?style=flat-square)](https://github.com/malahilghauri-design/mic-hackathon-3) | Can microscopy claims be checked against image evidence? | **33.07 dB** against a 31.38 dB baseline, **Dice 0.946**, **540 of 540** false claims caught, skeptic F1 **0.919** |
-| [![Prompt Injection Firewall](https://img.shields.io/badge/Prompt%20Injection%20Firewall-e0509e?style=flat-square)](https://github.com/malahilghauri-design/prompt-injection-firewall) | How far can defence layers cut attack success? | Attack success **0.147**, accuracy **0.906**, ROC-AUC **0.973** |
+| [![Prompt Injection Firewall](https://img.shields.io/badge/Prompt%20Injection%20Firewall-b08d57?style=flat-square)](https://github.com/malahilghauri-design/prompt-injection-firewall) | How far can defence layers cut attack success? | Attack success **0.147**, accuracy **0.906**, ROC-AUC **0.973** |
 | [![LLM Judge Debiasing](https://img.shields.io/badge/LLM%20Judge%20Debiasing-4f7cff?style=flat-square)](https://github.com/malahilghauri-design/llm-judge-debiasing) | How much do LLM judges flip when answer order changes? | Accuracy **0.750**, position flip rate **0.917** |
 | [![HippoRAG Graph Ablation](https://img.shields.io/badge/HippoRAG%20Ablation-2fd39a?style=flat-square)](https://github.com/malahilghauri-design/hipporag-graph-ablation) | Does graph retrieval beat the baseline on MuSiQue? | Recall at 10 gain of **+0.0938**, interval +0.0819 to +0.1060, n = 1,000 |
 | [![AgentGuard](https://img.shields.io/badge/AgentGuard-ffb454?style=flat-square)](https://github.com/malahilghauri-design/agentguard) | Can a guard layer stop a poisoned ticket from moving money? | Attack success **0.000** with detector and allowlist, benign utility **1.000**, 240 cases |
 | [![Haqq](https://img.shields.io/badge/Haqq-ff7eb6?style=flat-square)](https://github.com/malahilghauri-design/haqq) | Can girls in Pakistan get sourced rights and health answers safely? | **75 of 75** tests pass, **14 of 18** sources verified with official links |
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/malahilghauri-design/malahilghauri-design/main/assets/divider.svg?v=3" width="100%" alt=""/>
 
 ## Research areas
 
@@ -76,16 +76,16 @@ I am open to **funded research internships, fellowships and collaborations** in 
 
 Each repository carries the same six documents so the work is easy to audit. PRD, architecture, rules, design, task and memory, beside the code, results, figures, an animated demo and tests.
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/malahilghauri-design/malahilghauri-design/main/assets/divider.svg?v=3" width="100%" alt=""/>
 
 ## GitHub activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=malahilghauri-design&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1230&title_color=25c7d9&icon_color=e0509e&text_color=dbe4ff" alt="GitHub stats" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=malahilghauri-design&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1230&title_color=25c7d9&text_color=dbe4ff" alt="Top languages" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=malahilghauri-design&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0e1a2b&title_color=25c7d9&icon_color=b08d57&text_color=dbe4ff" alt="GitHub stats" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=malahilghauri-design&layout=compact&theme=tokyonight&hide_border=true&bg_color=0e1a2b&title_color=25c7d9&text_color=dbe4ff" alt="Top languages" height="165"/>
 
-<img src="https://streak-stats.demolab.com?user=malahilghauri-design&theme=tokyonight&hide_border=true&background=0b1230&ring=e0509e&fire=ffb454&currStreakLabel=25c7d9" alt="Contribution streak"/>
+<img src="https://streak-stats.demolab.com?user=malahilghauri-design&theme=tokyonight&hide_border=true&background=0e1a2b&ring=b08d57&fire=ffb454&currStreakLabel=25c7d9" alt="Contribution streak"/>
 
 </div>
 
@@ -93,7 +93,7 @@ Each repository carries the same six documents so the work is easy to audit. PRD
 
 Selected training includes the **Stanford Probability for AI** certificate, the **McKinsey.org Forward Program** badge, and Google data analytics and prompting course work through Tech Valley. Full list with links lives on [LinkedIn](https://www.linkedin.com/in/malahil-ghauri-4b5812357/).
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/malahilghauri-design/malahilghauri-design/main/assets/divider.svg?v=3" width="100%" alt=""/>
 
 ## Open to
 
@@ -103,6 +103,6 @@ Funded research internships, research collaborations and fellowships in LLM secu
 
 *Every number on this page comes from a run in the linked repository. Simulated data is labelled simulated.*
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/malahilghauri-design/malahilghauri-design/main/assets/divider.svg?v=3" width="100%" alt=""/>
 
 </div>
