@@ -15,13 +15,15 @@
 
 ## About me
 
-I am **Malahil Ghauri**, a 5th semester **BS Artificial Intelligence** student at **The Islamia University of Bahawalpur**, CGPA **3.81 out of 4.00**, studying in English medium.
+I am **Malahil Ghauri**, an AI researcher and 5th semester **BS Artificial Intelligence** student at **The Islamia University of Bahawalpur**, CGPA **3.81 out of 4.00**, studying in English medium.
 
-Most AI demos show one good output. My research asks a harder question. When the input is attacked, shifted or reordered, does the system still hold, and what does the fix cost?
+My research focuses on **trustworthy AI**: LLM security, evaluation reliability and agent safety. I design controlled experiments that compare models and methods under frozen conditions, then report what the evidence actually shows, including where a method falls short and what an improvement costs in accuracy, latency and compute.
 
-So every project on this profile follows one standard, the way a careful researcher works. **Frozen conditions. Named baselines. A model or method comparison. Accuracy tables and graphs from real runs. A claims ledger that points each claim to its evidence. Honest negatives in the headline, not hidden at the bottom. Reproducibility files so anyone can check my numbers.**
+Every repository here is built to a research standard. **Named baselines. Paired comparisons. Accuracy tables and graphs from real runs. A claims ledger that ties each claim to its evidence. Reproducibility files so any result can be checked.** The headline numbers below, from a firewall that cut attack success to 0.147 to a skeptic that caught 540 of 540 false scientific claims, all come from runs you can open and verify.
 
-I am building toward research in trustworthy AI, and I am looking for funded research internships, fellowships and collaborations in LLM security, evaluation reliability and agent safety.
+Alongside the research, I build applied AI for real users, including Haqq, a sourced rights and health information app for girls in Pakistan, and Mustaqbil, a scholarship guidance system with measured retrieval quality.
+
+I am open to **funded research internships, fellowships and collaborations** in trustworthy AI, and to research teams who value careful measurement over impressive demos.
 
 <div align="center">
 
