@@ -1,185 +1,68 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Malahil%20Ghauri&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Student%20%7C%20RAG%20%7C%20NLP%20%7C%20AI%20Safety%20Research&descAlignY=58&descAlign=50&descSize=16"/>
+# Malahil Ghauri
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=BS+Artificial+Intelligence+%40+IUB+Pakistan;Building+RAG+%26+LLM+Systems+from+Scratch;Urdu+NLP+Researcher+%7C+Low-Resource+Languages;Open+to+Remote+Internships+%26+Research" alt="Typing SVG"/>
+**BS Artificial Intelligence student and AI researcher**
 
-<br/>
+I test whether AI systems can be trusted, and I report the measured answer.
+LLM security. Evaluation reliability. Agent safety.
 
-<a href="https://www.linkedin.com/in/malahilghauri-4b5812357">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:moizghauri11@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<img src="https://komarev.com/ghpvc/?username=malahilghauri-design&color=00D9FF&style=for-the-badge&label=PROFILE+VIEWS"/>
+[LinkedIn](https://www.linkedin.com/in/malahil-ghauri-4b5812357/) · [Portfolio](https://github.com/malahilghauri-design/malahilghauri-design/blob/main/portfolio/index.html) · malahilghauri@gmail.com
 
 </div>
 
 ---
 
-### 🔭 Currently researching
+## What I research
 
-> **Roman Urdu RAG Bias Audit** — found a **79.4% retrieval consistency drop** in RAG pipelines caused purely by Roman Urdu spelling variation, using a novel metric I designed (Retrieval Consistency Score). [View the research →](https://github.com/malahilghauri-design/roman-urdu-rag-bias-audit)
+Most AI demos show one good output. My work asks a harder question. When the input is attacked, shifted, or reordered, does the system still hold, and what does the fix cost?
 
----
+Every project here follows the same standard. Frozen conditions. Named baselines. A model or method comparison. Accuracy tables and graphs from real runs. A claims ledger that points each claim to its evidence. Honest negatives in the headline, not hidden at the bottom. Reproducibility files so anyone can check my numbers.
 
-## 👩‍🔬 About me
+## Measured results
 
-```python
-malahil = {
-    "university"  : "Islamia University of Bahawalpur, Pakistan",
-    "degree"      : "BS Artificial Intelligence (2024–2028)",
-    "research"    : ["RAG Systems", "LLMs", "NLP", "AI Safety"],
-    "focus"       : "Low-resource language bias auditing & retrieval systems",
-    "tools"       : ["Python", "sentence-transformers", "FAISS", "Groq API", "Kaggle"],
-    "languages"   : ["English", "Urdu"],
-    "open_to"     : ["Remote Internships", "Research Collaborations"],
-    "mission"     : "Building AI that works for underrepresented languages"
-}
-```
+| Project | Question | Measured result |
+|---|---|---|
+| [Dark Factory](https://github.com/malahilghauri-design/Dark-factory) | Can a coding factory catch its own false success claims? | ARGUS caught 6 of 6 planted faults. Self verify caught 0 of 6. Local simulation, labelled as such |
+| [MICRO-SHERLOCK](https://github.com/malahilghauri-design/mic-hackathon-3) | Can microscopy claims be checked against image evidence? | 33.07 dB against a 31.38 dB baseline, Dice 0.946, 540 of 540 false claims caught, skeptic F1 0.919 |
+| [Prompt Injection Firewall](https://github.com/malahilghauri-design/prompt-injection-firewall) | How far can defence layers cut attack success? | Attack success 0.147, accuracy 0.906, ROC-AUC 0.973 |
+| [LLM Judge Debiasing](https://github.com/malahilghauri-design/llm-judge-debiasing) | How much do LLM judges flip when answer order changes? | Accuracy 0.750, position flip rate 0.917 |
+| [HippoRAG Graph Ablation](https://github.com/malahilghauri-design/hipporag-graph-ablation) | Does graph retrieval beat the baseline on MuSiQue? | Recall at 10 gain of +0.0938, interval +0.0819 to +0.1060, n = 1,000 |
+| [AgentGuard](https://github.com/malahilghauri-design/agentguard) | Can a guard layer stop a poisoned ticket from moving money? | Attack success 0.000 with detector and allowlist, benign utility 1.000, 240 cases |
+| [Haqq](https://github.com/malahilghauri-design/haqq) | Can girls in Pakistan get sourced rights and health answers safely? | 75 of 75 tests pass, 14 of 18 sources verified with official links |
 
----
+## Research areas
 
-## 🔬 Research projects
+**LLM and agent security.** Prompt injection defence under adaptive attack, and guard layers between agents and their tools.
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">🏆 Roman Urdu RAG Bias Audit</h3>
-      <p align="center">
-        <a href="https://github.com/malahilghauri-design/roman-urdu-rag-bias-audit">
-          <img src="https://img.shields.io/badge/View%20Repo-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
-        </a>
-      </p>
-      <p>Quantitative audit of retrieval instability in Roman Urdu RAG pipelines. Introduces a novel <b>Retrieval Consistency Score (RCS)</b> metric — found a <b>79.4% retrieval consistency drop</b> caused by spelling variation alone, across 18 diverse query intents on a 20K-sentence corpus.</p>
-      <p><b>Stack:</b> Python · sentence-transformers · FAISS · Hugging Face Datasets</p>
-    </td>
-    <td width="50%">
-      <h3 align="center">HippoRAG Ablation</h3>
-      <p align="center">
-        <a href="https://github.com/malahilghauri-design/hipporag-graph-ablation">
-          <img src="https://img.shields.io/badge/View%20Repo-0A66C2?style=for-the-badge&logo=github&logoColor=white"/>
-        </a>
-      </p>
-      <p>Reproduction of NeurIPS 2024 HippoRAG — PPR graph retrieval on MuSiQue benchmark (1000 queries). Python 3.12 patched.</p>
-      <p><b>Stack:</b> Python · contriever · networkx · Kaggle</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">Heart Disease ML Benchmark</h3>
-      <p align="center">
-        <a href="https://github.com/malahilghauri-design/heart-disease-prediction-analysis">
-          <img src="https://img.shields.io/badge/View%20Repo-0A66C2?style=for-the-badge&logo=github&logoColor=white"/>
-        </a>
-      </p>
-      <p>Decision Tree 71.9% ±4.94% vs Random Forest 79.4% ±1.92% — rigorous 10-seed statistical benchmark on UCI dataset.</p>
-      <p><b>Stack:</b> scikit-learn · pandas · NumPy · Matplotlib</p>
-    </td>
-    <td width="50%">
-      <h3 align="center">HealthLLM Reasoning Adapter</h3>
-      <p align="center">
-        <a href="https://github.com/malahilghauri-design/HealthLLM-Reasoning-Adapter">
-          <img src="https://img.shields.io/badge/View%20Repo-0A66C2?style=for-the-badge&logo=github&logoColor=white"/>
-        </a>
-      </p>
-      <p>Chain-of-thought LLM reasoning adapter for health QA using Groq API + Llama 3 with structured output evaluation.</p>
-      <p><b>Stack:</b> Groq API · Llama 3 · Python · Prompt Engineering</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">EduAI Jailbreak Prevention</h3>
-      <p align="center">
-        <a href="https://github.com/malahilghauri-design/EduAI-Jailbreak-Prevention">
-          <img src="https://img.shields.io/badge/View%20Repo-0A66C2?style=for-the-badge&logo=github&logoColor=white"/>
-        </a>
-      </p>
-      <p>AI safety — prompt injection and jailbreak detection for educational LLM chatbots with multi-layer guardrails.</p>
-      <p><b>Stack:</b> Python · LLM APIs · AI Safety</p>
-    </td>
-    <td width="50%">
-      <h3 align="center">Multi-Agent Poster Generator</h3>
-      <p align="center">
-        <a href="https://github.com/malahilghauri-design/multiagent-research-poster">
-          <img src="https://img.shields.io/badge/View%20Repo-0A66C2?style=for-the-badge&logo=github&logoColor=white"/>
-        </a>
-      </p>
-      <p>Agentic pipeline that auto-generates research posters from 5 published papers — real overlap and overflow metrics computed.</p>
-      <p><b>Stack:</b> Agentic AI · Python · LLM APIs</p>
-    </td>
-  </tr>
-</table>
+**Evaluation reliability.** LLM judge bias, flip rates, claim verification, and what each mitigation costs in accuracy, latency and compute.
 
----
+**Evidence first systems.** No claim accepted without a measurement, an independent check and a recorded decision.
 
-## 🛠️ Tech stack
+**Applied AI with a real user.** Scholarship guidance, rights and health information, and tools built for people who need them.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,git,github,vscode,kaggle&theme=dark" />
-</p>
+## How my repositories are organised
 
-<p align="center">
-  <img src="https://img.shields.io/badge/sentence--transformers-00D9FF?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/FAISS-00D9FF?style=for-the-badge&logo=meta&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Groq_API-00A67E?style=for-the-badge"/>
-</p>
+**Research.** Dark Factory, MICRO-SHERLOCK, prompt injection firewall, LLM judge debiasing, HippoRAG ablation, agent attribution, test time compute, VisAnomaly, RoboPick.
 
----
+**Applied products.** Haqq, Mustaqbil, AgentGuard, SehatAgent, multimodal document agent, heart disease evaluation.
 
-## 📊 GitHub stats
+**Foundations.** Sentiment classifier, pathfinding agent, CV object detector, personal AI agent, offline voice agent.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=malahilghauri-design&theme=tokyonight&hide_border=true&include_all_commits=true&show_icons=true&icon_color=00D9FF&title_color=00D9FF" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=malahilghauri-design&theme=tokyonight&hide_border=true&layout=compact&title_color=00D9FF" width="45%"/>
-</p>
+Each repository carries the same six documents so the work is easy to audit. PRD, architecture, rules, design, task and memory, beside the code, results, figures and tests.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=malahilghauri-design&theme=tokyonight&hide_border=true&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF"/>
-</p>
+## About me
 
----
+I am a 5th semester BS Artificial Intelligence student at The Islamia University of Bahawalpur, CGPA 3.81 out of 4.00. I study in English medium and I am building toward research in trustworthy AI.
 
-## 🏆 GitHub trophies
+Selected recognition and training includes the Stanford Probability for AI certificate, the McKinsey.org Forward Program badge, and Google data analytics and prompting course work through Tech Valley.
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=malahilghauri-design&theme=tokyonight&no-frame=true&margin-w=8&column=6"/>
-</p>
+## Open to
 
----
-
-## 🎓 Certifications
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Google%20AI%20Essentials-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google%20Prompting%20Essentials-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Generative%20AI-FF6F00?style=for-the-badge&logo=coursera&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cybersecurity-00599C?style=for-the-badge&logo=coursera&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Accelerate%20Job%20Search%20with%20AI-0077B5?style=for-the-badge&logo=coursera&logoColor=white"/>
-</p>
-
----
-
-## 🐍 Contribution snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/malahilghauri-design/malahilghauri-design/output/github-contribution-grid-snake-dark.svg" alt="Snake animation"/>
-</p>
-
----
-
-## 🤝 Open to
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Remote%20Internships-Open-00D9FF?style=for-the-badge&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Research%20Collaborations-Open-00D9FF?style=for-the-badge&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Freelance%20AI%20Projects-Open-00D9FF?style=for-the-badge&logoColor=black"/>
-</p>
-
----
+Funded research internships, research collaborations and fellowships in LLM security, evaluation and agent safety. If my measured results are useful to your lab or team, write to me at malahilghauri@gmail.com.
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer"/>
+
+*Every number on this page comes from a run in the linked repository. Simulated data is labelled simulated.*
+
 </div>

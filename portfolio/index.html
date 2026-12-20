@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Malahil Ghauri, AI Researcher</title>
+<style>
+:root{--bg:#0b1230;--panel:#121a42;--panel2:#0e1538;--ink:#f2f5ff;--muted:#b8c2e6;--cyan:#25c7d9;--cobalt:#4f7cff;--violet:#8b5cf6;--magenta:#e0509e;--emerald:#2fd39a;--amber:#ffb454;--line:rgba(169,198,255,.18)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",system-ui,-apple-system,sans-serif;line-height:1.6;overflow-x:hidden}
+#net{position:fixed;inset:0;z-index:0;opacity:.55}
+.aurora{position:fixed;border-radius:50%;filter:blur(90px);z-index:0;pointer-events:none;animation:drift 16s ease-in-out infinite alternate}
+.a1{width:520px;height:520px;background:rgba(79,124,255,.32);top:-160px;left:-120px}
+.a2{width:460px;height:460px;background:rgba(224,80,158,.24);top:32%;right:-180px;animation-delay:-5s}
+.a3{width:420px;height:420px;background:rgba(47,211,154,.20);bottom:-160px;left:26%;animation-delay:-9s}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(70px,50px) scale(1.12)}}
+main{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:0 22px 90px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0}
+.logo{font-weight:800;letter-spacing:.4px}
+.logo span{color:var(--cyan)}
+nav a{color:var(--muted);text-decoration:none;margin-left:22px;font-size:.95rem}
+nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:44px;align-items:center;padding:56px 0 64px}
+.eyebrow{color:var(--cyan);font-weight:700;letter-spacing:2.4px;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(2.6rem,6vw,4.4rem);line-height:1.05;margin:14px 0 18px}
+h1 .grad{background:linear-gradient(92deg,var(--cyan),var(--cobalt),var(--violet),var(--magenta),var(--cyan));background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 7s linear infinite}
+@keyframes shine{to{background-position:220% 0}}
+.lede{color:var(--muted);font-size:1.13rem;max-width:34rem}
+.btns{margin-top:28px;display:flex;gap:14px;flex-wrap:wrap}
+.btn{padding:12px 24px;border-radius:999px;text-decoration:none;font-weight:700;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn.primary{background:linear-gradient(92deg,var(--cobalt),var(--violet));color:#fff;box-shadow:0 12px 32px rgba(79,124,255,.35)}
+.btn.ghost{border:1px solid var(--line);color:var(--ink);background:rgba(18,26,66,.55)}
+.avatar-card{background:linear-gradient(160deg,rgba(79,124,255,.20),rgba(224,80,158,.14));border:1px solid var(--line);border-radius:28px;padding:28px;text-align:center;animation:float 6s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.avatar-card p{color:var(--muted);font-size:.9rem;margin-top:14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:8px 0 70px}
+.stat{background:rgba(18,26,66,.72);border:1px solid var(--line);border-radius:20px;padding:22px;transition:transform .25s,border-color .25s}
+.stat:hover{transform:translateY(-5px);border-color:var(--cyan)}
+.stat b{font-size:2rem;display:block}
+.stat span{color:var(--muted);font-size:.9rem}
+section{margin:76px 0}
+h2{font-size:clamp(1.7rem,3.6vw,2.4rem);margin-bottom:10px}
+.sub{color:var(--muted);max-width:44rem;margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card{background:rgba(18,26,66,.72);border:1px solid var(--line);border-radius:22px;padding:26px;position:relative;overflow:hidden;transition:transform .25s,border-color .25s}
+.card:before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--accent,var(--cyan))}
+.card:hover{transform:translateY(-6px);border-color:var(--accent,var(--cyan))}
+.card h3{font-size:1.25rem;margin-bottom:8px}
+.card p{color:var(--muted)}
+.card .result{margin-top:16px;font-weight:800;color:var(--accent,var(--cyan));font-size:1.05rem}
+.card a{color:var(--ink);font-weight:700;text-decoration:none}
+.card a:hover{text-decoration:underline}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+table{width:100%;border-collapse:collapse;background:rgba(14,21,56,.8);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+th,td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line)}
+th{color:var(--cyan);font-size:.85rem;letter-spacing:1.2px;text-transform:uppercase}
+td{color:var(--muted)} td:first-child{color:var(--ink);font-weight:700}
+.bar-row{display:grid;grid-template-columns:190px 1fr 70px;gap:14px;align-items:center;margin:14px 0}
+.bar{height:14px;background:rgba(169,198,255,.14);border-radius:999px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:999px;transition:width 1.3s ease}
+.certs{display:flex;flex-wrap:wrap;gap:12px}
+.chip{border:1px solid var(--line);background:rgba(18,26,66,.72);padding:10px 18px;border-radius:999px;color:var(--muted)}
+.chip b{color:var(--ink)}
+footer{border-top:1px solid var(--line);padding-top:34px;color:var(--muted);text-align:center}
+footer a{color:var(--cyan);text-decoration:none;font-weight:700}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}nav .links{display:none}.bar-row{grid-template-columns:120px 1fr 56px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<canvas id="net"></canvas>
+<div class="aurora a1"></div><div class="aurora a2"></div><div class="aurora a3"></div>
+<main>
+<nav>
+  <div class="logo">Malahil<span>.</span>Ghauri</div>
+  <div class="links"><a href="#research">Research</a><a href="#projects">Projects</a><a href="#results">Results</a><a href="#contact">Contact</a></div>
+</nav>
+
+<header class="hero">
+  <div>
+    <p class="eyebrow">AI Researcher · LLM Security and Evaluation</p>
+    <h1>I test whether AI can be <span class="grad">trusted</span>, then I publish the numbers.</h1>
+    <p class="lede">I am Malahil Ghauri, a BS Artificial Intelligence student at The Islamia University of Bahawalpur. My work compares models and methods under frozen conditions, with baselines, accuracy tables, graphs and honest negatives, so every claim can be checked.</p>
+    <div class="btns">
+      <a class="btn primary" href="https://github.com/malahilghauri-design">View GitHub</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/malahil-ghauri-4b5812357/">LinkedIn</a>
+    </div>
+  </div>
+  <div class="avatar-card" aria-label="Illustrated avatar of a female AI researcher">
+    <svg width="190" height="190" viewBox="0 0 200 200" role="img" aria-label="Female researcher illustration">
+      <circle cx="100" cy="100" r="92" fill="#121a42"/>
+      <circle cx="100" cy="100" r="92" fill="none" stroke="#25c7d9" stroke-width="2" stroke-dasharray="6 8"/>
+      <path d="M52 168c8-30 26-44 48-44s40 14 48 44z" fill="#4f7cff"/>
+      <path d="M62 92c0-34 16-54 38-54s38 20 38 54c0 22-8 40-18 48H80C70 132 62 114 62 92z" fill="#2a1c4e"/>
+      <ellipse cx="100" cy="96" rx="27" ry="32" fill="#f0c8a8"/>
+      <path d="M73 92c2-26 13-40 27-40s25 14 27 40c-8-16-16-22-27-22s-19 6-27 22z" fill="#2a1c4e"/>
+      <circle cx="90" cy="98" r="3" fill="#1c1430"/><circle cx="110" cy="98" r="3" fill="#1c1430"/>
+      <path d="M91 114q9 7 18 0" stroke="#b45a7a" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <rect x="118" y="140" width="46" height="32" rx="5" fill="#0e1538" stroke="#25c7d9"/>
+      <path d="M126 162l8-10 7 6 10-13" stroke="#2fd39a" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </svg>
+    <p>Illustrated avatar. Research identity, measured results.</p>
+  </div>
+</header>
+
+<div class="stats">
+  <div class="stat"><b data-count="6" data-suffix=" of 6">0</b><span>planted faults caught by ARGUS, self verify caught 0</span></div>
+  <div class="stat"><b data-count="540" data-suffix=" of 540">0</b><span>false microscopy claims caught by the skeptic</span></div>
+  <div class="stat"><b data-count="0.147" data-dec="3">0</b><span>attack success after firewall defence layers</span></div>
+  <div class="stat"><b data-count="3.81" data-dec="2">0</b><span>CGPA out of 4.00, BS Artificial Intelligence</span></div>
+</div>
+
+<section id="research" class="reveal">
+  <h2>Research focus</h2>
+  <p class="sub">One question runs through all of it. When the input is attacked, shifted or reordered, does the system still hold, and what does the fix cost?</p>
+  <div class="grid">
+    <article class="card" style="--accent:var(--magenta)"><h3>LLM and agent security</h3><p>Prompt injection defence under adaptive attack, and guard layers between an agent and the tools that can move money or delete records.</p><p class="result">Attack success cut to 0.147</p></article>
+    <article class="card" style="--accent:var(--cyan)"><h3>Evaluation reliability</h3><p>LLM judge bias, flip rates, scientific claim verification, and the accuracy and compute cost of every mitigation.</p><p class="result">Judge verdicts flipped at 0.917</p></article>
+    <article class="card" style="--accent:var(--emerald)"><h3>Evidence first systems</h3><p>No claim accepted without a measurement, an independent check and a recorded decision. The Dark Factory and MICRO-SHERLOCK both run on this rule.</p><p class="result">6 of 6 faults caught, 0 false rejections</p></article>
+    <article class="card" style="--accent:var(--amber)"><h3>Applied AI with a real user</h3><p>Scholarship guidance, rights and health information, and tools built for people who actually need them, with sourced answers.</p><p class="result">Haqq, 75 of 75 tests pass</p></article>
+  </div>
+</section>
+
+<section id="projects" class="reveal">
+  <h2>Flagship projects</h2>
+  <p class="sub">Each card carries the measured headline. Full tables, graphs, claims ledgers and code live in the repository.</p>
+  <div class="grid">
+    <article class="card" style="--accent:var(--violet)"><h3>Dark Factory, ARGUS and ProofChain</h3><p>An evidence gated coding factory where planner, builder, checker and verifier are separated, and no agent trusts another agent claim of success.</p><p class="result">6 of 6 planted faults caught. Baselines 0 of 6</p><p><a href="https://github.com/malahilghauri-design/Dark-factory">Open repository</a></p></article>
+    <article class="card" style="--accent:var(--cyan)"><h3>MICRO-SHERLOCK</h3><p>Evidence first microscopy intelligence. A dose estimating agent measures, a skeptic verifies every scientific claim against image evidence.</p><p class="result">33.07 dB, Dice 0.946, skeptic F1 0.919</p><p><a href="https://github.com/malahilghauri-design/mic-hackathon-3">Open repository</a></p></article>
+    <article class="card" style="--accent:var(--magenta)"><h3>Prompt Injection Firewall</h3><p>Defence layers compared against no defence on the same frozen prompts, with latency and bypass rates measured.</p><p class="result">Attack success 0.147, ROC-AUC 0.973</p><p><a href="https://github.com/malahilghauri-design/prompt-injection-firewall">Open repository</a></p></article>
+    <article class="card" style="--accent:var(--cobalt)"><h3>LLM Judge Debiasing</h3><p>Position, length and self preference bias in LLM judges, measured across two open models in both answer orders.</p><p class="result">Accuracy 0.750, flip rate 0.917</p><p><a href="https://github.com/malahilghauri-design/llm-judge-debiasing">Open repository</a></p></article>
+    <article class="card" style="--accent:var(--emerald)"><h3>HippoRAG Graph Ablation</h3><p>Graph retrieval against a no graph baseline on 1,000 MuSiQue queries, paired with bootstrap intervals.</p><p class="result">Recall at 10 gain +0.0938</p><p><a href="https://github.com/malahilghauri-design/hipporag-graph-ablation">Open repository</a></p></article>
+    <article class="card" style="--accent:var(--amber)"><h3>Haqq</h3><p>Rights, health and safety information for girls in Pakistan, with sourced answers and a design made for the new generation.</p><p class="result">75 of 75 tests, 14 of 18 sources verified</p><p><a href="https://github.com/malahilghauri-design/haqq">Open repository</a></p></article>
+  </div>
+</section>
+
+<section id="results" class="reveal">
+  <h2>Results at a glance</h2>
+  <p class="sub">Measured numbers only. Simulated data is labelled simulated in every repository.</p>
+  <div class="bar-row"><span>False claims caught</span><div class="bar"><i data-w="100" style="background:var(--emerald)"></i></div><b>540/540</b></div>
+  <div class="bar-row"><span>Planted faults caught</span><div class="bar"><i data-w="100" style="background:var(--violet)"></i></div><b>6 of 6</b></div>
+  <div class="bar-row"><span>Firewall accuracy</span><div class="bar"><i data-w="91" style="background:var(--magenta)"></i></div><b>0.906</b></div>
+  <div class="bar-row"><span>Judge flip rate</span><div class="bar"><i data-w="92" style="background:var(--amber)"></i></div><b>0.917</b></div>
+  <div class="bar-row"><span>VisAnomaly image AUROC</span><div class="bar"><i data-w="92" style="background:var(--cyan)"></i></div><b>0.919</b></div>
+  <br>
+  <table>
+    <tr><th>Project</th><th>Comparison</th><th>Measured result</th></tr>
+    <tr><td>AgentGuard</td><td>Detector and allowlist, 240 cases</td><td>Attack success 0.000, benign utility 1.000</td></tr>
+    <tr><td>Mustaqbil</td><td>28 scholarships, 390 passages</td><td>Precision at 3 is 16 of 16, abstention 8 of 8</td></tr>
+    <tr><td>Heart disease evaluation</td><td>Gradient Boosting, Random Forest, Decision Tree</td><td>78.70 percent, 78.42 percent, 72.55 percent</td></tr>
+    <tr><td>Test time compute</td><td>Greedy, self-consistency, self-revision</td><td>0.400, 0.400, 0.500 at pilot scale</td></tr>
+  </table>
+</section>
+
+<section class="reveal">
+  <h2>Certificates and training</h2>
+  <p class="sub">Selected training. Full list with links lives on LinkedIn.</p>
+  <div class="certs">
+    <span class="chip"><b>Stanford</b> Probability for AI</span>
+    <span class="chip"><b>McKinsey.org</b> Forward Program</span>
+    <span class="chip"><b>Google</b> Data Analytics</span>
+    <span class="chip"><b>Google</b> Prompting Essentials</span>
+    <span class="chip"><b>Google</b> Cybersecurity course work</span>
+    <span class="chip"><b>Tech Valley</b> AI and ML course work</span>
+  </div>
+</section>
+
+<footer id="contact">
+  <h2>Open to funded research</h2>
+  <p class="sub" style="margin:0 auto 18px">Research internships, fellowships and collaborations in LLM security, evaluation and agent safety.</p>
+  <p><a href="mailto:malahilghauri@gmail.com">malahilghauri@gmail.com</a> · <a href="https://github.com/malahilghauri-design">GitHub</a> · <a href="https://www.linkedin.com/in/malahil-ghauri-4b5812357/">LinkedIn</a></p>
+  <p style="margin-top:16px">Every number on this page comes from a run in the linked repository.</p>
+</footer>
+</main>
+<script>
+const c=document.getElementById('net'),x=c.getContext('2d');let W,H,pts=[],mouse={x:-999,y:-999};
+function size(){W=c.width=innerWidth;H=c.height=innerHeight;pts=Array.from({length:Math.min(90,W/14)},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.45,vy:(Math.random()-.5)*.45}))}
+size();addEventListener('resize',size);
+addEventListener('pointermove',e=>{mouse.x=e.clientX;mouse.y=e.clientY});
+(function tick(){x.clearRect(0,0,W,H);for(const p of pts){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+const dm=Math.hypot(p.x-mouse.x,p.y-mouse.y);if(dm<130){p.x+=(p.x-mouse.x)/dm*1.4;p.y+=(p.y-mouse.y)/dm*1.4}
+x.beginPath();x.arc(p.x,p.y,1.7,0,7);x.fillStyle='rgba(127,240,200,.85)';x.fill();
+for(const q of pts){const d=Math.hypot(p.x-q.x,p.y-q.y);if(d<125){x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.strokeStyle='rgba(79,124,255,'+(0.20*(1-d/125))+')';x.stroke()}}}
+requestAnimationFrame(tick)})();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');
+e.target.querySelectorAll('.bar i').forEach(b=>b.style.width=b.dataset.w+'%')}}),{threshold:.18});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.querySelectorAll('[data-count]').forEach(el=>{const end=parseFloat(el.dataset.count),dec=parseInt(el.dataset.dec||0),suf=el.dataset.suffix||'';let t0=null;
+function step(t){if(!t0)t0=t;const k=Math.min(1,(t-t0)/1500);el.textContent=(end*(1-Math.pow(1-k,3))).toFixed(dec)+suf;if(k<1)requestAnimationFrame(step)}
+requestAnimationFrame(step)});
+</script>
+</body>
+</html>
